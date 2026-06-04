@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კორპორატიული პორტალი</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        body { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); height: 100vh; display: flex; justify-content: center; align-items: center; color: #333; }
+        .login-box { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); width: 100%; max-width: 400px; text-align: center; }
+        h2 { margin-bottom: 10px; color: #1e3c72; }
+        p { font-size: 14px; color: #666; margin-bottom: 20px; }
+        .input-group { text-align: left; margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-size: 14px; font-weight: bold; }
+        input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+        input:focus { border-color: #1e3c72; outline: none; }
+        button { width: 100%; padding: 12px; background: #1e3c72; border: none; color: white; font-size: 16px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+        button:hover { background: #2a5298; }
+        footer { margin-top: 20px; font-size: 12px; color: #888; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>სამსახურის პორტალი</h2>
+        <p>გთხოვთ გაიაროთ ავტორიზაცია</p>
+        <form onsubmit="event.preventDefault(); alert('სისტემა მზადების პროცესშია!');">
+            <div class="input-group">
+                <label>კორპორატიული მეილი</label>
+                <input type="email" placeholder="სახელი@კომპანია.com" required>
+            </div>
+            <div class="input-group">
+                <label>პაროლი</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit">შესვლა</button>
+        </form>
+        <footer>© 2026 ყველა უფლება დაცულია</footer>
+    </div>
+</body>
+</html>
